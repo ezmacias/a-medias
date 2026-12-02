@@ -1,2 +1,4 @@
 # A Medias
 Subí todos los archivos a la raíz de un repositorio GitHub. En Settings > Pages, elegí Deploy from a branch, main, / (root). Abrí la URL HTTPS publicada. La PWA funciona offline después de la primera carga completa. En iOS usá Compartir > Añadir a pantalla de inicio. WhatsApp necesita conexión. Los datos se guardan localmente; nueva cuenta reemplaza la anterior. El algoritmo compensa saldos y usa una estrategia voraz, sin garantizar el mínimo matemático global de transferencias. En modo detallado por consumo, cada gasto se divide entre los consumidores seleccionados; para importes individuales exactos usá modo rápido por consumo. No realiza pagos reales.
+
+Modo avanzado: permite nombres, título de juntada, alias y seguimiento de transferencias. Desactivarlo oculta esos datos sin borrarlos. El resumen de WhatsApp utiliza emojis y negritas.
